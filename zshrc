@@ -145,3 +145,7 @@ export PATH="$HOME/bin:$PATH"
 if command -v direnv &>/dev/null; then
   eval "$(direnv hook zsh)"
 fi
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/brianchung/.local/bin:$PATH"
