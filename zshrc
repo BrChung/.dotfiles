@@ -148,4 +148,4 @@ fi
 
 
 # Added by Antigravity CLI installer
-export PATH="/Users/brianchung/.local/bin:$PATH"
+export PATH="$HOME/.local/bin:$PATH"
